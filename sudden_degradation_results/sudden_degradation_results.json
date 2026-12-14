@@ -1,0 +1,88 @@
+{
+    "experiment": "Sudden Actuator Degradation and Online Adaptation",
+    "method": "Online Q-Learning",
+    "impaired_joint": "Index finger flexion",
+    "normal_response_probability": 1.0,
+    "degraded_response_probability": 0.15,
+    "adaptation_episodes": 6000,
+    "evaluation_trials_per_gesture": 30,
+    "normal_operation": {
+        "success_rate_percent": 99.72222222222223,
+        "average_reward": 25.84722222222222,
+        "average_steps": 5.944444444444445,
+        "average_final_distance": 0.022222222222222223
+    },
+    "after_degradation": {
+        "success_rate_percent": 94.16666666666667,
+        "average_reward": 24.201111111111114,
+        "average_steps": 10.683333333333334,
+        "average_final_distance": 0.19166666666666668
+    },
+    "after_adaptation": {
+        "success_rate_percent": 94.72222222222221,
+        "average_reward": 24.294444444444444,
+        "average_steps": 10.694444444444445,
+        "average_final_distance": 0.18611111111111112
+    },
+    "performance_drop_percentage_points": 5.555555555555557,
+    "recovery_percentage_points": 0.5555555555555429,
+    "remaining_gap_percentage_points": 5.000000000000014,
+    "adaptation_time_seconds": 4.984408199998143,
+    "checkpoint_episodes": [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+        3500,
+        4000,
+        4500,
+        5000,
+        5500,
+        6000
+    ],
+    "checkpoint_success_rates": [
+        94.16666666666667,
+        94.72222222222221,
+        94.72222222222221,
+        94.72222222222221,
+        94.72222222222221,
+        94.72222222222221,
+        94.72222222222221,
+        94.72222222222221,
+        94.72222222222221,
+        94.72222222222221,
+        94.72222222222221,
+        94.72222222222221
+    ],
+    "checkpoint_average_rewards": [
+        24.201111111111114,
+        24.294444444444444,
+        24.294444444444444,
+        24.294444444444444,
+        24.294444444444444,
+        24.294444444444444,
+        24.294444444444444,
+        24.294444444444444,
+        24.294444444444444,
+        24.294444444444444,
+        24.294444444444444,
+        24.294444444444444
+    ],
+    "checkpoint_final_distances": [
+        0.19166666666666668,
+        0.18611111111111112,
+        0.18611111111111112,
+        0.18611111111111112,
+        0.18611111111111112,
+        0.18611111111111112,
+        0.18611111111111112,
+        0.18611111111111112,
+        0.18611111111111112,
+        0.18611111111111112,
+        0.18611111111111112,
+        0.18611111111111112
+    ],
+    "note": "The experiment simulates a sudden reduction in the index finger actuator response. The frozen controller is evaluated before and after degradation. The adaptive controller then updates its Q-table using feedback from the simulated hand. This is a simulation-only experiment."
+}

@@ -1,0 +1,84 @@
+{
+    "experiment": "Actuator Response Sensitivity Analysis",
+    "response_levels": [
+        1.0,
+        0.6,
+        0.35,
+        0.15
+    ],
+    "adaptation_episodes_per_condition": 6000,
+    "evaluation_trials_per_gesture": 30,
+    "impaired_joint": "Index finger flexion",
+    "results": {
+        "100": {
+            "response_probability": 1.0,
+            "frozen_controller": {
+                "success_rate_percent": 99.72222222222223,
+                "average_reward": 25.84722222222222,
+                "average_steps": 5.944444444444445,
+                "average_final_distance": 0.022222222222222223
+            },
+            "adaptive_controller": {
+                "success_rate_percent": 99.72222222222223,
+                "average_reward": 25.84722222222222,
+                "average_steps": 5.944444444444445,
+                "average_final_distance": 0.022222222222222223
+            },
+            "success_rate_improvement_percentage_points": 0.0,
+            "adaptation_training_time_seconds": 2.236676399999851
+        },
+        "60": {
+            "response_probability": 0.6,
+            "frozen_controller": {
+                "success_rate_percent": 99.72222222222223,
+                "average_reward": 25.78666666666667,
+                "average_steps": 6.55,
+                "average_final_distance": 0.022222222222222223
+            },
+            "adaptive_controller": {
+                "success_rate_percent": 100.0,
+                "average_reward": 25.877500000000005,
+                "average_steps": 6.502777777777778,
+                "average_final_distance": 0.0
+            },
+            "success_rate_improvement_percentage_points": 0.27777777777777146,
+            "adaptation_training_time_seconds": 2.3495371999997587
+        },
+        "35": {
+            "response_probability": 0.35,
+            "frozen_controller": {
+                "success_rate_percent": 99.44444444444444,
+                "average_reward": 25.622777777777774,
+                "average_steps": 7.716666666666667,
+                "average_final_distance": 0.025
+            },
+            "adaptive_controller": {
+                "success_rate_percent": 99.44444444444444,
+                "average_reward": 25.622777777777774,
+                "average_steps": 7.716666666666667,
+                "average_final_distance": 0.025
+            },
+            "success_rate_improvement_percentage_points": 0.0,
+            "adaptation_training_time_seconds": 2.5858292000011716
+        },
+        "15": {
+            "response_probability": 0.15,
+            "frozen_controller": {
+                "success_rate_percent": 94.16666666666667,
+                "average_reward": 24.201111111111114,
+                "average_steps": 10.683333333333334,
+                "average_final_distance": 0.19166666666666668
+            },
+            "adaptive_controller": {
+                "success_rate_percent": 94.72222222222221,
+                "average_reward": 24.294444444444444,
+                "average_steps": 10.694444444444445,
+                "average_final_distance": 0.18611111111111112
+            },
+            "success_rate_improvement_percentage_points": 0.5555555555555429,
+            "adaptation_training_time_seconds": 3.249781799997436
+        }
+    },
+    "total_experiment_time_seconds": 11.357812400001421,
+    "note": "Each actuator response condition starts from the same original Q-table. Frozen and adaptive controllers are evaluated using the same initial configurations and evaluation random seed. Adaptation is assessed only within the simulated actuator environment."
+}

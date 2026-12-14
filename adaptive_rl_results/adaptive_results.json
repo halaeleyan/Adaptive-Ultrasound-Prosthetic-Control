@@ -1,0 +1,10 @@
+{
+    "method": "SVM with Sequential Q-Learning",
+    "episodes": 100,
+    "test_samples": 1200,
+    "baseline_svm_accuracy": 0.9316666666666666,
+    "adaptive_controller_accuracy": 0.9141666666666667,
+    "accuracy_difference_percentage_points": -1.749999999999996,
+    "rl_training_time_seconds": 5.135238500000014,
+    "final_average_reward": 9.2675
+}

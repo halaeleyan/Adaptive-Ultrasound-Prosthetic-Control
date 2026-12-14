@@ -1,0 +1,10 @@
+{
+    "method": "Linear SVM + Q-Learning",
+    "test_samples": 1200,
+    "episodes": 100,
+    "baseline_svm_accuracy": 0.9316666666666666,
+    "svm_q_learning_accuracy": 0.9316666666666666,
+    "accuracy_difference_percentage_points": 0.0,
+    "rl_training_time_seconds": 2.3903872966766357,
+    "final_average_training_reward": 9.35
+}

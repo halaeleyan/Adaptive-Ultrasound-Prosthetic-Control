@@ -1,0 +1,18 @@
+{
+    "model": "Custom CNN",
+    "mode": "mirror",
+    "subject": "Subject_1",
+    "image_size": 64,
+    "epochs_requested": 5,
+    "epochs_completed": 5,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "training_samples": 4320,
+    "validation_samples": 480,
+    "test_samples": 1200,
+    "accuracy": 0.29,
+    "macro_precision": 0.2603052325349177,
+    "macro_recall": 0.29,
+    "macro_f1": 0.20820058725309876,
+    "training_time_seconds": 49.3550766000003
+}

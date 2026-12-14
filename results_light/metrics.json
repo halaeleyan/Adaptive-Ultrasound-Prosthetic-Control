@@ -1,0 +1,14 @@
+{
+    "model": "SVM RBF",
+    "dataset": "Forearm Ultrasound Gestures",
+    "mode": "mirror",
+    "subject": "Subject_1",
+    "image_size": "56x56",
+    "training_samples": 996,
+    "testing_samples": 1200,
+    "accuracy": 0.7725,
+    "macro_precision": 0.8324976725000809,
+    "macro_recall": 0.7725,
+    "macro_f1": 0.7352546382153805,
+    "training_time_seconds": 53.183327198028564
+}

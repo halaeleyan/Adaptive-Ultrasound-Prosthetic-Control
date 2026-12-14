@@ -1,0 +1,32 @@
+{
+    "controller": "Q-Learning",
+    "classifier": "Linear SVM",
+    "dataset": "mirror / Subject_1",
+    "training_samples": 4800,
+    "testing_samples": 1200,
+    "episodes": 100,
+    "learning_rate": 0.1,
+    "discount_factor": 0.0,
+    "baseline_svm_accuracy": 0.9316666666666666,
+    "adaptive_controller_accuracy": 0.9316666666666666,
+    "accuracy_difference_percentage_points": 0.0,
+    "rl_training_time_seconds": 5.652984500000457,
+    "final_average_reward": 9.3175,
+    "reward_correct": 10,
+    "reward_wrong": -3,
+    "gesture_mapping": {
+        "0": "IndFlex",
+        "1": "MidFlex",
+        "2": "RinFlex",
+        "3": "PinFlex",
+        "4": "IndPinch",
+        "5": "IndMidPinch",
+        "6": "IndMidRinPinch",
+        "7": "AllPinch",
+        "8": "MidRinPinch",
+        "9": "Fist",
+        "10": "Hook",
+        "11": "Open"
+    },
+    "method_note": "The Q-learning controller uses the SVM predicted gesture as its state and a prosthetic gesture configuration as its action. Training labels provide reward feedback. Gamma is zero because samples are treated as independent decisions rather than a continuous physical movement sequence."
+}
